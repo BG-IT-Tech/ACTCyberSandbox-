@@ -1,0 +1,46 @@
+name: Windows Scenario Validation
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "scenarios/**"
+      - "tooling/**"
+      - ".github/workflows/windows-validate.yml"
+
+jobs:
+  win-001-validate:
+    name: WIN-001 Validate submission
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate WIN-001
+        shell: pwsh
+        run: |
+          pwsh -NoProfile -File scenarios/win-001-eventlog-bruteforce-hunt/validation/validate.ps1
+
+  win-002-validate:
+    name: WIN-002 Validate fix
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup + Inject fault + Validate fix (WIN-002)
+        shell: pwsh
+        run: |
+          pwsh -NoProfile -File scenarios/win-002-service-down-misconfig/setup/setup.ps1
+          pwsh -NoProfile -File scenarios/win-002-service-down-misconfig/inject-fault/break.ps1
+          pwsh -NoProfile -File scenarios/win-002-service-down-misconfig/solution/fix.ps1
+          pwsh -NoProfile -File scenarios/win-002-service-down-misconfig/validation/validate.ps1
+
+  win-003-validate:
+    name: WIN-003 Validate hardening baseline
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup + Inject fault + Validate fix (WIN-003)
+        shell: pwsh
+        run: |
+          pwsh -NoProfile -File scenarios/win-003-security-baseline-hardening/setup/setup.ps1
+          pwsh -NoProfile -File scenarios/win-003-security-baseline-hardening/inject-fault/break.ps1
+          pwsh -NoProfile -File scenarios/win-003-security-baseline-hardening/solution/hardening.ps1
+          pwsh -NoProfile -File scenarios/win-003-security-baseline-hardening/validation/validate.ps1

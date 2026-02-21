@@ -1,0 +1,11 @@
+{"TimeCreated":"2026-02-19T20:01:10Z","EventID":4625,"TargetUserName":"j.smith","IpAddress":"10.10.5.23","WorkstationName":"WS-023","LogonType":10,"Status":"0xC000006D","SubStatus":"0xC000006A"}
+{"TimeCreated":"2026-02-19T20:01:30Z","EventID":4625,"TargetUserName":"j.smith","IpAddress":"10.10.5.23","WorkstationName":"WS-023","LogonType":10,"Status":"0xC000006D","SubStatus":"0xC000006A"}
+{"TimeCreated":"2026-02-19T20:01:50Z","EventID":4625,"TargetUserName":"j.smith","IpAddress":"10.10.5.23","WorkstationName":"WS-023","LogonType":10,"Status":"0xC000006D","SubStatus":"0xC000006A"}
+{"TimeCreated":"2026-02-19T20:02:10Z","EventID":4625,"TargetUserName":"j.smith","IpAddress":"10.10.5.23","WorkstationName":"WS-023","LogonType":3,"Status":"0xC000006D","SubStatus":"0xC000006A"}
+{"TimeCreated":"2026-02-19T20:02:30Z","EventID":4625,"TargetUserName":"j.smith","IpAddress":"10.10.5.23","WorkstationName":"WS-023","LogonType":3,"Status":"0xC000006D","SubStatus":"0xC000006A"}
+{"TimeCreated":"2026-02-19T20:03:00Z","EventID":4625,"TargetUserName":"a.brown","IpAddress":"10.10.9.88","WorkstationName":"WS-088","LogonType":3,"Status":"0xC000006D","SubStatus":"0xC000006A"}
+{"TimeCreated":"2026-02-19T20:03:25Z","EventID":4625,"TargetUserName":"a.brown","IpAddress":"10.10.9.88","WorkstationName":"WS-088","LogonType":3,"Status":"0xC000006D","SubStatus":"0xC000006A"}
+{"TimeCreated":"2026-02-19T20:04:10Z","EventID":4625,"TargetUserName":"svc.backup","IpAddress":"10.10.5.99","WorkstationName":"SRV-099","LogonType":3,"Status":"0xC000006D","SubStatus":"0xC000006A"}
+{"TimeCreated":"2026-02-19T20:04:40Z","EventID":4625,"TargetUserName":"j.smith","IpAddress":"10.10.5.23","WorkstationName":"WS-023","LogonType":10,"Status":"0xC000006D","SubStatus":"0xC000006A"}
+{"TimeCreated":"2026-02-19T20:05:10Z","EventID":4624,"TargetUserName":"j.smith","IpAddress":"10.10.5.23","WorkstationName":"WS-023","LogonType":10}
+{"TimeCreated":"2026-02-19T20:05:12Z","EventID":4672,"TargetUserName":"j.smith","IpAddress":"10.10.5.23","WorkstationName":"WS-023","LogonType":10}

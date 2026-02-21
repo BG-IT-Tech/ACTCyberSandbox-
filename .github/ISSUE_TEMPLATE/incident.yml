@@ -1,0 +1,58 @@
+name: Incident Ticket
+description: File an incident-style ticket for a scenario
+title: "[INCIDENT] <short description>"
+labels: ["incident"]
+body:
+  - type: input
+    id: scenario
+    attributes:
+      label: Scenario ID
+      placeholder: "win-001 / win-002 / win-003"
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - P1 (Critical)
+        - P2 (High)
+        - P3 (Medium)
+        - P4 (Low)
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Who/what is impacted and how?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Logs, event IDs, timestamps, error messages, screenshots (links).
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: What do you think is happening?
+    validations:
+      required: true
+  - type: textarea
+    id: mitigation
+    attributes:
+      label: Mitigation / Fix
+      description: What did you do to fix it?
+    validations:
+      required: false
+  - type: textarea
+    id: prevention
+    attributes:
+      label: Preventive Actions
+      description: What would stop this happening again?
+    validations:
+      required: false
